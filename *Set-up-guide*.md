@@ -10,6 +10,6 @@ Start by following these steps:
 2. Install all of the tools from the [Tools list](https://github.com/umich-software-prototyping-clinic/ionic-example-app/wiki/2.-Tools-list)
 3. Download this project to your computer. Refer to the [web-app download instructions](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Download-instructions) to copy the project files.
 4. Add the parse keys to the app Follow the [Parse keys guide](https://github.com/umich-software-prototyping-clinic//ionic-example-app/wiki/4.-Parse-keys-guide) to configure the app to work with your parse account.
-5. Try running your app by following these [steps](https://github.com/umich-software-prototyping-clinic//ionic-example-app/wiki/5.-Running-Ionic)
+5. Try running your app by following the [Running Ionic](https://github.com/umich-software-prototyping-clinic//ionic-example-app/wiki/5.-Running-Ionic)
 6. Learn how to add a button in our app Follow our guide to adding a button. You can view changes by reloading the page.
 7. Use your web development skills to build mobile apps.
